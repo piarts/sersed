@@ -1,0 +1,14 @@
+DirectoryIndex index.php index.html
+
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^([^/]+)$ $1.php [L]
+
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+RewriteRule ^iletisim$ contact.php [L]
+RewriteRule ^hakkimizda$ about.php [L]
+RewriteRule ^katalog$ assets/img/Sersed-Katalog.pdf [L]
