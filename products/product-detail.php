@@ -163,7 +163,7 @@ if (!$currentProduct) {
 
             <div class="col-lg-6">
                 <div class="vl-product-info">
-                    <h2 class="product-title"><?php echo $currentProduct['name']; ?></h2>
+                   <!-- <h2 class="product-title"><?php /*echo $currentProduct['name']; */?></h2>-->
                     <div class="vl-product-specs mb-30">
                         <h4 class="specs-title"><?php echo t('technical_specs'); ?></h4>
                         <div class="specs-table-scroll">

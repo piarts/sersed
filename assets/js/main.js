@@ -625,10 +625,11 @@ $('.counter').counterUp({
 
 
     $(window).on("load", function (event) {
-      setTimeout(function () {
-        $(".preloader").fadeToggle();
-      }, 200);
-    
+        setTimeout(function () {
+            $(".preloader").fadeOut(500, function() {
+                $(this).remove(); // Tamamen DOM'dan kaldır
+            });
+        }, 200);
     });
     
 

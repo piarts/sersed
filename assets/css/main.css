@@ -1,45 +1,17 @@
-/*
-============================
-Name:  Helpy - Charity HTML Template
-Version: 1.0.0
-Description: Helpy -Charity HTML Template
-Author: Unifato Themes
-Author URI: https://themeforest.net/user/unifato/portfolio
-Location:
-============================
-*/
-/*============= TYPHOGRAPHY AREA STARS ===============*/
-/*============= HEDAER CSS AREA ===============*/
-/*============= MENU CSS AREA STARS ===============*/
-/*============= HERO CSS AREA ===============*/
-/*============= ABOUT CSS AREA ===============*/
-/*============= BREADCRUMB CSS AREA ===============*/
-/*============= SERVICE CSS AREA ===============*/
-/*============= WORK CSS AREA ===============*/
-/*============= CAUSE CSS AREA ===============*/
-/*============= TESTIMONIAL CSS AREA ===============*/
-/*============= CHOOSE CSS AREA ===============*/
-/*============= BLOG CSS AREA ===============*/
-/*============= COMON CSS AREA ===============*/
-/*============= SIDEBAR CSS AREA ===============*/
-/*============= Counter CSS AREA ===============*/
-/*============= BUTTON CSS AREA  ===============*/
-/*============= PROGRESS CSS AREA ===============*/
-/*============= BRANDS CSS AREA ===============*/
-/*============= EVENT CSS AREA ===============*/
-/*============= CONTACT CSS AREA ===============*/
-/*============= TAB CSS AREA ===============*/
-/*============= PRELOADER CSS AREA ===============*/
-/*============= TEAM CSS AREA ===============*/
-/*============= FAQ CSS AREA ===============*/
-/*============= CTA CSS AREA ===============*/
-/*============= GALLERY CSS AREA ===============*/
-/*============= 404 CSS AREA ===============*/
-/*============= SCROLLTOP CSS AREA ===============*/
-/*============= FOOTER CSS AREA ===============*/
-/*============= SPACING CSS AREA ===============*/
-/*============= TYPHOGRAPHY AREA STARS ===============*/
 @import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Quicksand:wght@300..700&display=swap");
+/* Google Fonts - Örnek fontlar */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap');
+
+/* Türkçe karakter desteği için */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@font-face {
+  font-family: 'Ageo';
+  src: url('/assets/fonts/Ageo.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
 html, body {
   overflow-x: hidden;
 }
@@ -660,7 +632,7 @@ Location:
   color: var(--ztc-text-text-3);
   font-size: var(--ztc-font-size-font-s44);
   line-height: var(--ztc-specing-height52);
-  font-family: var(--ztc-family-font2);
+  font-family: 'Ageo', sans-serif;
   font-weight: var(--ztc-weight-bold);
   padding-top: 16px;
   padding-bottom: 16px;
@@ -681,7 +653,7 @@ Location:
   color: var(--ztc-text-text-2);
   font-size: var(--ztc-font-size-font-s18);
   line-height: var(--ztc-specing-height28);
-  font-family: var(--ztc-family-font1);
+  font-family: 'Ageo', sans-serif;
   font-weight: var(--ztc-weight-semibold);
 }
 .vl-section-title-1.white .subtitle {
@@ -693,7 +665,7 @@ Location:
   color: var(--ztc-text-text-1);
   font-size: var(--ztc-font-size-font-s44);
   line-height: var(--ztc-specing-height44);
-  font-family: var(--ztc-family-font2);
+  font-family: 'Ageo', sans-serif;
   font-weight: var(--ztc-weight-bold);
 }
 @media only screen and (min-width: 768px) and (max-width: 991px) {
@@ -721,14 +693,14 @@ Location:
   color: var(--ztc-text-text-1);
   font-size: var(--ztc-font-size-font-s20);
   line-height: var(--ztc-specing-height20);
-  font-family: var(--ztc-family-font1);
+  font-family: 'Ageo', sans-serif;
   font-weight: var(--ztc-weight-semibold);
 }
 .vl-section-title-2 .title {
   color: var(--ztc-text-text-1);
   font-size: var(--ztc-font-size-font-s64);
   line-height: var(--ztc-specing-height72);
-  font-family: var(--ztc-family-font2);
+  font-family: 'Ageo', sans-serif;
   font-weight: var(--ztc-weight-bold);
   padding-top: 16px;
   padding-bottom: 32px;
@@ -752,7 +724,7 @@ Location:
   color: var(--ztc-text-text-10);
   font-size: var(--ztc-font-size-font-s18);
   line-height: var(--ztc-specing-height18);
-  font-family: var(--ztc-family-font1);
+  font-family: 'Ageo', sans-serif;
   font-weight: var(--ztc-weight-semibold);
   padding: 8px 12px;
 }
@@ -760,7 +732,7 @@ Location:
   color: var(--ztc-text-text-8);
   font-size: var(--ztc-font-size-font-s44);
   line-height: var(--ztc-specing-height44);
-  font-family: var(--ztc-family-font2);
+  font-family: 'Ageo', sans-serif;
   font-weight: var(--ztc-weight-bold);
   padding-top: 16px;
   padding-bottom: 16px;
@@ -775,7 +747,7 @@ Location:
   color: var(--ztc-text-text-9);
   font-size: var(--ztc-font-size-font-s18);
   line-height: var(--ztc-specing-height28);
-  font-family: var(--ztc-family-font1);
+  font-family: 'Ageo', sans-serif;
   font-weight: var(--ztc-weight-semibold);
 }
 
@@ -787,7 +759,7 @@ Location:
   display: inline-block;
   font-size: var(--ztc-font-size-font-s20);
   line-height: var(--ztc-specing-height20);
-  font-family: var(--ztc-family-font1);
+  font-family: 'Ageo', sans-serif;
   font-weight: var(--ztc-weight-semibold);
 }
 @media (max-width: 767px) {
@@ -800,7 +772,7 @@ Location:
   color: var(--ztc-text-text-11);
   font-size: var(--ztc-font-size-font-s64);
   line-height: var(--ztc-specing-height72);
-  font-family: var(--ztc-family-font2);
+  font-family: 'Ageo', sans-serif;
   font-weight: var(--ztc-weight-bold);
   padding-top: 16px;
   padding-bottom: 20px;
@@ -822,7 +794,7 @@ Location:
   color: var(--ztc-text-text-13);
   font-size: var(--ztc-font-size-font-s20);
   line-height: var(--ztc-specing-height30);
-  font-family: var(--ztc-family-font1);
+  font-family: 'Ageo', sans-serif;
   font-weight: var(--ztc-weight-semibold);
 }
 @media only screen and (min-width: 1200px) and (max-width: 1399px) {
@@ -840,14 +812,14 @@ Location:
   display: inline-block;
   font-size: var(--ztc-font-size-font-s18);
   line-height: var(--ztc-specing-height18);
-  font-family: var(--ztc-family-font1);
+  font-family: 'Ageo', sans-serif;
   font-weight: var(--ztc-weight-semibold);
 }
 .vl-section-title3 .title {
   color: var(--ztc-text-text-11);
   font-size: var(--ztc-font-size-font-s44);
   line-height: var(--ztc-specing-height52);
-  font-family: var(--ztc-family-font2);
+  font-family: 'Ageo', sans-serif;
   font-weight: var(--ztc-weight-bold);
   padding-top: 16px;
   padding-bottom: 16px;
@@ -868,7 +840,7 @@ Location:
   color: var(--ztc-text-text-13);
   font-size: var(--ztc-font-size-font-s18);
   line-height: var(--ztc-specing-height28);
-  font-family: var(--ztc-family-font1);
+  font-family: 'Ageo', sans-serif;
   font-weight: var(--ztc-weight-semibold);
 }
 @media only screen and (min-width: 1200px) and (max-width: 1399px) {
@@ -885,14 +857,14 @@ Location:
   display: inline-block;
   font-size: var(--ztc-font-size-font-s18);
   line-height: var(--ztc-specing-height18);
-  font-family: var(--ztc-family-font1);
+  font-family: 'Ageo', sans-serif;
   font-weight: var(--ztc-weight-semibold);
 }
 .vl-section-title4 .title {
   color: var(--ztc-text-text-15);
   font-size: var(--ztc-font-size-font-s44);
   line-height: var(--ztc-specing-height52);
-  font-family: var(--ztc-family-font2);
+  font-family: 'Ageo', sans-serif;
   font-weight: var(--ztc-weight-bold);
   padding-top: 16px;
   padding-bottom: 16px;
@@ -923,7 +895,7 @@ Location:
   display: inline-block;
   font-size: var(--ztc-font-size-font-s18);
   line-height: var(--ztc-specing-height18);
-  font-family: var(--ztc-family-font1);
+  font-family: 'Ageo', sans-serif;
   font-weight: var(--ztc-weight-semibold);
   color: var(--ztc-text-text-6);
 }
@@ -931,7 +903,7 @@ Location:
   color: var(--ztc-text-text-3);
   font-size: var(--ztc-font-size-font-s44);
   line-height: var(--ztc-specing-height54);
-  font-family: var(--ztc-family-font2);
+  font-family: 'Ageo', sans-serif;
   font-weight: var(--ztc-weight-bold);
   padding-top: 16px;
   padding-bottom: 16px;
@@ -946,7 +918,7 @@ Location:
   color: var(--ztc-text-text-2);
   font-size: var(--ztc-font-size-font-s18);
   line-height: var(--ztc-specing-height28);
-  font-family: var(--ztc-family-font1);
+  font-family: 'Ageo', sans-serif;
   font-weight: var(--ztc-weight-semibold);
 }
 
@@ -1391,7 +1363,7 @@ a, button {
   color: var(--ztc-text-text-3);
   font-size: var(--ztc-font-size-font-s18);
   line-height: var(--ztc-specing-height18);
-  font-family: var(--ztc-family-font1);
+  ffont-family: 'Ageo', sans-serif;
   font-weight: var(--ztc-weight-bold);
   padding: 8px 8px 8px 20px;
   border-radius: 50px;
@@ -1458,7 +1430,7 @@ a, button {
   color: var(--ztc-text-text-3);
   font-size: var(--ztc-font-size-font-s18);
   line-height: var(--ztc-specing-height18);
-  font-family: var(--ztc-family-font1);
+  font-family: 'Ageo', sans-serif;
   font-weight: var(--ztc-weight-bold);
   padding: 8px 8px 8px 20px;
   border-radius: 50px;
@@ -5105,7 +5077,7 @@ span.tooltipp-2 {
   animation-duration: 1s;
   -webkit-animation-fill-mode: forwards;
   animation-fill-mode: forwards;
-  background: var(--ztc-text-text-3);
+  background-color: #003EAA;
   transition: all 0.4s;
 }
 .header-area.homepage1.sticky.header-area2 {
@@ -7941,7 +7913,7 @@ span.tooltipp-2 {
   color: var(--ztc-text-text-16);
   font-size: var(--ztc-font-size-font-s20);
   line-height: var(--ztc-specing-height30);
-  font-family: var(--ztc-family-font1);
+  font-family: 'Ageo', sans-serif;
   font-weight: var(--ztc-weight-semibold);
 }
 .vl-testimonial4 .testimonial-slides-wrap .slider-content-box .slider-flex {
@@ -7960,7 +7932,7 @@ span.tooltipp-2 {
   color: var(--ztc-text-text-15);
   font-size: var(--ztc-font-size-font-s20);
   line-height: var(--ztc-specing-height20);
-  font-family: var(--ztc-family-font2);
+  font-family: 'Ageo', sans-serif;
   font-weight: var(--ztc-weight-bold);
   display: block;
   padding-bottom: 12px;
@@ -7974,7 +7946,7 @@ span.tooltipp-2 {
   color: var(--ztc-text-text-15);
   font-size: var(--ztc-font-size-font-s18);
   line-height: var(--ztc-specing-height18);
-  font-family: var(--ztc-family-font1);
+  font-family: 'Ageo', sans-serif;
   font-weight: var(--ztc-weight-semibold);
 }
 .vl-testimonial4 .slider-sm .slick-list {
@@ -8190,7 +8162,7 @@ section.vl-testimonial4.vl-testimonial-inner.testimonial2.sp2 .smarrow.abarow.ar
   font-size: var(--ztc-font-size-font-s20);
   line-height: var(--ztc-specing-height20);
   font-weight: var(--ztc-weight-semibold);
-  font-family: var(--ztc-family-font1);
+  font-family: 'Ageo', sans-serif;
   padding: 8px 12px;
   transform: translateX(100px);
   opacity: 0;
@@ -8210,8 +8182,8 @@ section.vl-testimonial4.vl-testimonial-inner.testimonial2.sp2 .smarrow.abarow.ar
   color: var(--ztc-text-text-1);
   font-size: var(--ztc-font-size-font-s90);
   line-height: var(--ztc-specing-height92);
-  font-weight: var(--ztc-weight-bold);
-  font-family: var(--ztc-family-font2);
+  font-weight: var(--ztc-weight-semibold);
+  font-family: 'Ageo', sans-serif;
   padding-top: 16px;
   padding-bottom: 16px;
   transform: translateX(250px);
@@ -11485,9 +11457,10 @@ section.vl-testimonial4.vl-testimonial-inner.testimonial2.sp2 .smarrow.abarow.ar
 }
 
 .vl-product-content .title a {
-  font-family: var(--ztc-family-font2) ;
+  font-family: 'Ageo', sans-serif;
   color: #133a9e;
-  font-weight: 600;
+  font-size: 24px;
+  font-weight: 700;
   text-decoration: none;
   transition: color 0.3s ease;
 }
@@ -11606,9 +11579,9 @@ section.vl-testimonial4.vl-testimonial-inner.testimonial2.sp2 .smarrow.abarow.ar
   font-weight: 500;
 }
 .product-title {
-  font-family:var(--ztc-family-font2);
-  font-size: 30px;
-  font-weight: 800;
+  font-family: 'Ageo', sans-serif;
+  font-size: 40px;
+  font-weight: 1000;
   color: #a89a36;
   line-height: 1.2;
   margin-bottom: 30px;
@@ -11843,3 +11816,466 @@ section.vl-testimonial4.vl-testimonial-inner.testimonial2.sp2 .smarrow.abarow.ar
   font-size: 16px;
 }
 
+.vl-about-section {
+  padding: 0;
+  background: #FFFFFF; /* Arkaplan rengi beyaz yapıldı */
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vl-about-hero-content {
+  text-align: right; /* Sağ tarafa hizalandı */
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.vl-about-plant-image {
+  position: absolute; /* Mutlak konumlandırma */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.vl-about-plant-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* Görseli kırpmadan sığdırır */
+  object-position: left; /* Tam ortalar (sol kenara yaslar) */
+  transition: transform 0.3s ease;
+}
+
+.vl-about-plant-image:hover img {
+  transform: scale(1.05);
+}
+
+.vl-about-overlay-content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* İçeriği sağa hizala */
+  /* backdrop-filter: blur(2px); Kaldırıldı */
+  /* background: linear-gradient(...) kaldırıldı */
+}
+
+.overlay-inner {
+  max-width: 600px;
+  margin-right: 5%; /* Sağ taraftan boşluk */
+  padding: 60px 40px;
+  color: #333; /* Metin rengi okunabilir olması için koyu yapıldı (isteğe bağlı) */
+  text-align: right; /* Metinleri sağa hizala */
+}
+
+.overlay-subtitle {
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #2757f1;
+  margin-bottom: 15px;
+  display: block;
+}
+
+.overlay-title {
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 25px;
+  color: #333; /* Metin rengi okunabilir olması için koyu yapıldı (isteğe bağlı) */
+  text-shadow: none; /* Metin gölgesi kaldırıldı, netlik için */
+}
+
+.overlay-description {
+  font-size: 16px;
+  line-height: 1.6;
+  opacity: 0.95;
+  margin-bottom: 35px;
+  color: #555; /* Metin rengi okunabilir olması için koyu yapıldı (isteğe bağlı) */
+  text-shadow: none; /* Metin gölgesi kaldırıldı, netlik için */
+}
+
+.overlay-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: flex-end; /* Butonları sağa hizala */
+  flex-wrap: wrap;
+}
+
+.about-btn, .video-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 30px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-btn {
+  background: linear-gradient(45deg, #112467, #142a75);
+  color: white;
+  border: none;
+  box-shadow: 0 5px 15px rgb(21, 43, 122);
+}
+
+.about-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgb(28, 64, 189);
+  color: white;
+}
+
+.video-btn {
+  /* Arkaplanı tamamen şeffaf veya daha belirgin bir renk yapabiliriz */
+  background: rgba(0, 0, 0, 0.1); /* Hafif koyu şeffaf */
+  color: #333; /* Buton metin rengi koyu yapıldı */
+  border: 2px solid rgba(0, 0, 0, 0.2); /* Koyu şeffaf kenarlık */
+  backdrop-filter: none; /* Butondan blur kaldırıldı */
+}
+
+.video-btn:hover {
+  background: rgba(0, 0, 0, 0.2);
+  border-color: rgba(0, 0, 0, 0.4);
+  transform: translateY(-3px);
+  color: #333;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.video-icon {
+  width: 35px;
+  height: 35px;
+  background: rgb(16, 34, 97);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: white;
+}
+
+/* Responsive Tasarım */
+@media (max-width: 768px) {
+  .vl-about-section {
+    min-height: auto;
+    padding: 20px 0; /* Üst ve alt boşluk */
+    display: block; /* Flex yerine block */
+  }
+
+  .vl-about-hero-content {
+    position: static; /* Mobilde üst üste binmeyi önler */
+    width: 100%;
+    height: auto; /* Sabit yükseklik yerine içerik kadar */
+    text-align: center; /* Ortalı */
+    margin-bottom: 20px;
+  }
+
+  .vl-about-plant-image {
+    position: relative; /* Mobilde absolute değil */
+    width: 100%;
+    height: auto; /* Görselin kendi oranını korur */
+    display: flex;
+    justify-content: center;
+    align-items: flex-end; /* Görseli alt ortada tut */
+  }
+
+  .vl-about-plant-image img {
+    width: 100%;
+    height: auto; /* Oranlı küçülür */
+    object-fit: contain;
+    object-position: center bottom; /* El ve fidan odakta */
+    max-height: 70vh; /* Görsel ekranı taşmasın */
+  }
+
+  .vl-about-overlay-content {
+    position: static; /* Mobilde overlay içerik alta geçer */
+    width: 100%;
+    height: auto;
+    background: none; /* Arkaplan kaldırıldı */
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  .overlay-inner {
+    padding: 20px;
+    margin: 0 auto;
+    text-align: center;
+    max-width: 90%;
+  }
+
+  .overlay-title {
+    font-size: 28px;
+  }
+
+  .overlay-description {
+    font-size: 15px;
+  }
+
+  .overlay-buttons {
+    display: flex;
+    flex-direction: column; /* Alt alta */
+    align-items: center; /* Butonları ortalar */
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .about-btn, .video-btn {
+    width: 50%;
+  }
+}
+
+@media (max-width: 480px) {
+  .vl-about-hero-content {
+    max-height: 100vh; /* Çok küçük ekranlarda resim yüksekliğini daha da kısıtlar */
+  }
+
+  .vl-about-plant-image img {
+    object-position: center bottom; /* Yine altta ve ortada kalması için */
+  }
+
+  .overlay-inner {
+    padding: 30px 20px;
+  }
+
+  .overlay-title {
+    font-size: 28px;
+    color: #333;
+  }
+
+  .overlay-description {
+    font-size: 14px;
+    color: #555;
+  }
+
+  .about-btn, .video-btn {
+    padding: 12px 25px;
+    font-size: 14px;
+    max-width: 250px;
+  }
+}
+
+/* Animasyon Efektleri */
+.about-btn span, .video-btn span {
+  transition: transform 0.3s ease;
+}
+
+.about-btn:hover span {
+  transform: translateX(5px);
+}
+
+.video-btn:hover .video-icon {
+  animation: pulse 1s infinite;
+  background: rgb(40, 78, 214);
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+/* Görsel Yüklenme Animasyonu */
+.vl-about-plant-image::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+  transform: translateX(-100%);
+  animation: shimmer 2s infinite;
+  z-index: 2;
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+/* Video Modal Stilleri */
+.video-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  animation: fadeIn 0.3s ease;
+}
+
+.video-modal-content {
+  position: relative;
+  width: 90%;
+  max-width: 800px;
+  aspect-ratio: 16/9;
+}
+
+.video-modal-content iframe {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+.video-modal-close {
+  position: absolute;
+  top: -50px;
+  right: 0;
+  color: white;
+  font-size: 35px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.video-modal-close:hover {
+  color: #182f81;
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.1);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Gradient overlay için ek efekt */
+.vl-about-overlay-content::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0; /* Sol yerine sağ */
+  width: 100%;
+  height: 100%;
+  background: none; /* Bu gradient efekti de kaldırıldı, netlik için */
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Görsel Yükleme Animasyonu için boş pseudo-element kaldırıldı */
+/* .vl-about-plant-image::before { ... } kaldırıldı */
+
+/* Gradient overlay için ek efekt kaldırıldı */
+/* .vl-about-overlay-content::before { ... } kaldırıldı */
+:root {
+    --accent: #1C2430;      /* Ana koyu mavi-gri */
+    --highlight: #E39B37;   /* Turuncu vurgu */
+    --bg: #F9FAFB;          /* Zemin */
+    --card: #FFFFFF;
+    --text: #333;
+}
+
+body.blog-page {
+    background-color: var(--bg);
+    color: var(--text);
+}
+
+/* Section title */
+.vl-blog-section .title {
+    color: var(--accent);
+}
+.vl-section-title-1 .subtitle {
+    color: var(--highlight);
+    font-weight: 700;
+}
+
+/* Blog card */
+.blog-card {
+    background: var(--card);
+    border-radius: 14px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+    transition: all 0.3s ease;
+    overflow: hidden;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+.blog-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+}
+.blog-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+.blog-card-body {
+    padding: 20px 24px;
+}
+.blog-card-body h3 {
+    font-size: 1.25rem;
+    color: var(--accent);
+    font-weight: 600;
+}
+.blog-card-body p {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+.blog-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    color: #888;
+    margin-bottom: 8px;
+}
+.blog-card .read-more {
+    color: var(--highlight);
+    font-weight: 600;
+    text-decoration: none;
+}
+.blog-card .read-more:hover {
+    text-decoration: underline;
+}
+
+/* CTA alanı */
+.vl-cta {
+    margin-top: 40px;
+}
+.vl-cta .title {
+    color: var(--accent);
+}
+.vl-cta .vl-cta-content p {
+    color: #444;
+}
+.vl-cta .form-control {
+    border: 1px solid #ddd;
+}
+.vl-cta button.header-btn1 {
+    background-color: var(--highlight);
+    border: none;
+    color: #fff;
+}
+.vl-cta button.header-btn1:hover {
+    opacity: 0.9;
+}

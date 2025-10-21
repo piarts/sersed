@@ -8,6 +8,10 @@ return [
     'nav_projects' => 'Our Products',
     'nav_contact' => 'Contact',
     'nav_e_catalog' => 'E-CATALOG',
+    'let_s_start' => "Let's Start",
+    'contact_info' => 'Contact Information',
+    'social_media' => 'Social Media',
+    'address_detail' => 'Yeni Sanayi Neighborhood, 581 Street No:10, Nazilli / Aydın, Türkiye',
     // Navigation
     'home' => 'Home',
     'about' => 'About Us',
@@ -34,6 +38,55 @@ return [
     'about_box_2_text' => 'With our domestic production strength, quality material understanding, and models developed according to field needs, we stand by our farmers in all conditions. Every trailer is a promise of trust.',
     'about_small_text' => 'We understand the effort spent in the field and carry the load together. With our durable and functional products, we keep pace with agriculture\'s rhythm and work to make your job easier.',
     'our_video' => 'Our Video',
+    'about_us_button' => 'About Us',
+
+    // About page main content
+    'about_page_subtitle' => 'ABOUT US',
+    'about_page_main_title' => 'We Add Strength to Our Farmers\' Power',
+    'about_page_main_description' => 'As Sersed, Turkey\'s trusted agricultural equipment manufacturer, we partner in our farmers\' success with modern and durable trailers, tank trailers, and special agricultural equipment.',
+
+    'about_page_secondary_description' => 'We serve farmers throughout Turkey with our semi-trailers, tank trailers, UTV/ATV transport trailers, and special agricultural equipment produced in our Denizli-based factory. We provide long-lasting durability with solid construction and quality material usage.',
+
+    'about_page_feature_1' => 'Powerful trailer solutions with 15-20 ton capacity',
+    'about_page_feature_2' => 'Specially designed trailers for UTV and ATV transport',
+    'about_page_feature_3' => 'Turkey-wide sales and service network',
+
+    // Mission section
+    'mission_title' => 'Our Mission: Agriculture\'s Technology Partner',
+    'mission_description_1' => 'To contribute to the modernization of Turkish agriculture, we increase our farmers\' productivity with our trailers and agricultural equipment produced with the highest quality materials.',
+    'mission_description_2' => 'With our production and service network extending from Denizli to all of Turkey, we aim to be a reliable brand that is always by our farmers\' side.',
+
+    'mission_point_1' => 'Leading technology in monoblock and semi-trailer production',
+    'mission_point_2' => 'Effective transportation with tank trailer systems',
+    'mission_point_3' => 'Special solutions with UTV/ATV transport trailers',
+    'mission_point_4' => 'Environmentally friendly production and sustainable quality approach',
+
+    // Vision section
+    'vision_section_subtitle' => 'LOOKING TO THE FUTURE',
+    'vision_section_title' => 'Turkey\'s Trailer Leader',
+    'vision_section_description' => 'Our vision is to be Turkey\'s leading brand in trailer and special equipment production in the agricultural sector, and to be the reliable partner of our farmers with innovative designs and superior quality.',
+
+    // Tab contents
+    'mission_tab' => 'Mission',
+    'vision_tab' => 'Vision',
+    'history_tab' => 'History',
+
+    'mission_tab_content' => 'Our fundamental mission is to produce durable and reliable trailers suitable for our farmers\' needs, support agricultural productivity with modern agricultural equipment, and contribute to the development of Turkish agriculture.',
+
+    'vision_tab_content' => 'Our vision is to be Turkey\'s leading brand in agricultural trailer and special equipment production, and to become the indispensable choice of our farmers with a production approach open to continuous innovation.',
+
+    'history_tab_content' => 'In our production journey that started in Denizli, we are today one of Turkey\'s reliable trailer manufacturers with continuously developing technology and increasing customer satisfaction.',
+
+    // Statistics section
+    'stats_subtitle' => 'OUR STATISTICS',
+    'stats_title' => 'Strong Production, Satisfied Customers',
+    'stats_description' => 'We prove our reliability in the agricultural sector with the quality production we achieve in our modern production facilities and thousands of satisfied farmers.',
+
+    'stats_projects_completed' => 'Completed Trailers',
+    'stats_monthly_capacity' => 'Production Facility Area',
+    'stats_natural_stones' => 'Quality Guarantee',
+    'stats_partners_customers' => 'Satisfied Farmer',
+    'contact_us_button' => 'Get in Touch',
 
     // Testimonials
     'testimonials' => 'TESTIMONIALS',
@@ -67,37 +120,91 @@ return [
         ['image' => 'assets/img/gallery/vl-gallery-1.5.png'],
         ['image' => 'assets/img/gallery/vl-gallery-1.6.png'],
     ],
+    'blogs' => 'Blog',
+    'blog_items' => [
+        [
+            'id' => 1,
+            'title' => 'Field Diaries: Success Stories of Our Farmers',
+            'summary' => 'Browse real-life stories of our farmers who increased productivity through Sersed’s modern trailers and equipment.',
+            'date' => '16 October 2025',
+            'author' => 'Ahmet Yılmaz',
+            'image' => 'product-1-1.webp',
+            'content' => '<p>In this article you will find stories of farmers who used Sersed equipment, broke harvest records and reduced costs...</p>'
+        ],
+        [
+            'id' => 2,
+            'title' => 'Tips to Increase Efficiency in Agriculture',
+            'summary' => 'Learn how modern trailers and equipment can make your farming processes more efficient.',
+            'date' => '16 October 2025',
+            'author' => 'Mehmet Demir',
+            'image' => 'product-19-2.webp',
+            'content' => '<p>With Sersed’s strong and long-lasting equipment you can speed up your work in the field...</p>'
+        ],
+        [
+            'id' => 3,
+            'title' => 'Collaboration for Success: Farmer & Sersed Hand in Hand',
+            'summary' => 'Discover how teamwork and strong equipment lead to big achievements.',
+            'date' => '16 October 2025',
+            'author' => 'Zeynep Kaya',
+            'image' => 'product-18-1.webp',
+            'content' => '<p>We reveal how our collaborations with farmers have improved productivity...</p>'
+        ],
+        [
+            'id' => 4,
+            'title' => 'Stories of Change: Inspiring Agricultural Projects',
+            'summary' => 'Learn about agricultural projects across Turkey and how they impact our farmers.',
+            'date' => '16 October 2025',
+            'author' => 'Ali Can',
+            'image' => 'product-7-1.webp',
+            'content' => '<p>Sersed-supported projects that bring transformation to agriculture...</p>'
+        ],
+        [
+            'id' => 5,
+            'title' => 'Making a Difference: Innovative Solutions in Agriculture',
+            'summary' => 'Our next-generation agricultural equipment offers solutions and measurable results.',
+            'date' => '16 October 2025',
+            'author' => 'Ayşe Arslan',
+            'image' => 'product-11-2.webp',
+            'content' => '<p>Explore innovative uses of our durable and functional trailers in the field...</p>'
+        ],
+        [
+            'id' => 6,
+            'title' => 'Empowering Our Farmers: Inspiration & Support',
+            'summary' => 'Explore Sersed’s support programmes and inspiring success stories from our farmers.',
+            'date' => '16 October 2025',
+            'author' => 'Murat Güneş',
+            'image' => 'product-26-2.webp',
+            'content' => '<p>Farmers strengthened by our support: their success stories...</p>'
+        ],
+        [
+            'id' => 7,
+            'title' => 'Inspiring Change: Hope & Success',
+            'summary' => 'Stories of farmers who created positive change through determination and solid equipment.',
+            'date' => '16 October 2025',
+            'author' => 'Fatma Koç',
+            'image' => 'product-27.webp',
+            'content' => '<p>Hopeful transformation stories from agriculture...</p>'
+        ],
+        [
+            'id' => 8,
+            'title' => 'Building the Future: Cooperation and Support',
+            'summary' => 'How working together builds a brighter future in agriculture.',
+            'date' => '16 October 2025',
+            'author' => 'Mustafa Şahin',
+            'image' => 'product-19-1.webp',
+            'content' => '<p>The impact of collaboration culture in agriculture...</p>'
+        ],
+        [
+            'id' => 9,
+            'title' => 'Strengthening Change: Stories & Updates',
+            'summary' => 'Latest news and success stories from Sersed’s ongoing projects.',
+            'date' => '16 October 2025',
+            'author' => 'Elif Yıldız',
+            'image' => 'product-4.webp',
+            'content' => '<p>Notes from our current field-projects and updates...</p>'
+        ],
+    ],
 
-    // Blog
-    'blogs' => 'Blogs',
-    'blog_title' => 'Lighten Your Load, Strengthen Your Farming',
-    'blog_description' => 'Heavy loads are no longer a problem with Sersed Trailers. With our innovative solutions, we bring together efficiency, safety, and aesthetics in transportation. Discover our blog for tips, usage recommendations, and industry news.',
-    'read_more' => 'Read More',
-
-    'blog_1' => [
-        'title' => 'The Name of Strength and Trust in Trailers: Sersed',
-        'summary' => 'Sersed Trailers are preferred in every sector with their durability, long-lasting structure, and engineering design. Get inspired by real application examples.',
-        'image' => 'vl-blg-1.1.webp',
-        'date' => 'June 16, 2025',
-        'author' => 'Kerim Öztürk',
-        'link' => 'blog-single.php',
-    ],
-    'blog_2' => [
-        'title' => 'Silent Heroes of Transportation: Trailers',
-        'summary' => 'Every Sersed trailer is a combination of engineering and production quality. It\'s not just a transportation vehicle; it\'s an indispensable supporter of your business.',
-        'image' => 'vl-blg-1.2.webp',
-        'date' => 'June 20, 2025',
-        'author' => 'Kerim Öztürk',
-        'link' => 'blog-single.php',
-    ],
-    'blog_3' => [
-        'title' => 'Sersed Signature in Industrial Projects',
-        'summary' => 'Examine the contributions of Sersed Trailers to special projects in agriculture, construction, and logistics sectors.',
-        'image' => 'vl-blg-1.3.webp',
-        'date' => 'July 1, 2025',
-        'author' => 'Kerim Öztürk',
-        'link' => '#',
-    ],
 
     // CTA Section
     'cta_title' => 'Every Load Travels Safely with Sersed Trailers',
@@ -136,7 +243,7 @@ return [
     'send_mail' => 'Send Email',
     'address' => 'Address',
     'our_location' => 'Our Location',
-    'address_detail' => 'Yeni Sanayi Mh. 581 Sk. No:10 NAZİLLİ / AYDIN',
+    'address_detail' => 'Yeni Sanayi Neighborhood, 581 Street No:10, Nazilli / Aydın, Türkiye',
     'cta_title' => 'Every Load Carried with Sersed is a Story of Trust',
     'cta_description' => 'Every choice is a step towards solidity and long-term use. Grow your business with Sersed trailers, continue on your path with confidence.',
     'view_details' => 'View Details',

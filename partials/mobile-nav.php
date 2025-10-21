@@ -57,18 +57,20 @@
     </div>
     <div class="mobile-nav mobile-nav1">
         <ul class="mobile-nav-list nav-list1">
-            <li><a href="index.php">Anasayfa</a></li>
-            <li><a href="about.php">Hakkımızda</a></li>
-            <li><a href="blog.php">Blog</a></li>
-            <li><a href="products/products.php">Ürünlerimiz</a></li>
-            <li><a href="contact.php">İletişim</a></li>
+            <li><a href="index.php"><?= t('nav_home'); ?></a></li>
+            <li><a href="about.php"><?= t('nav_about'); ?></a></li>
+            <li><a href="blog.php"><?= t('nav_blog'); ?></a></li>
+            <li><a href="products/products.php"><?= t('nav_projects'); ?></a></li>
+            <li><a href="contact.php"><?= t('nav_contact'); ?></a></li>
         </ul>
 
         <div class="allmobilesection">
-            <a href="contact.php" class="header-mobile-btn1">Hadi Başlayalım <span><i class="fa-solid fa-arrow-right"></i></span></a>
+            <a href="contact.php" class="header-mobile-btn1">
+                <?= t('let_s_start'); ?> <span><i class="fa-solid fa-arrow-right"></i></span>
+            </a>
 
             <div class="vl-mobile-contact1">
-                <h3 class="title">İletişim Bilgileri</h3>
+                <h3 class="title"><?= t('contact_info'); ?></h3>
                 <div class="footer1-contact-info">
                     <div class="contact-info-single">
                         <div class="contact-info-icon">
@@ -91,11 +93,11 @@
                             <i class="fa-solid fa-location-dot"></i>
                         </div>
                         <div class="contact-info-text">
-                            <span>Yeni Mahalle Köfündede Sokak No:27 Kat:2 Buldan / DENİZLİ</span>
+                            <span><?= t('address_detail'); ?></span>
                         </div>
                     </div>
                     <div class="vl-mobile-contact1">
-                        <h3 class="title">Sosyal Medya</h3>
+                        <h3 class="title"><?= t('social_media'); ?></h3>
                         <div class="social-links-mobile-menu">
                             <ul>
                                 <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>

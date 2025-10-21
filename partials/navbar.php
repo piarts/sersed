@@ -4,10 +4,7 @@
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-6">
-                    <div class="vl-header-top-content">
-                        <!--<p>Are you ready to free case evaluation today? </p>
-                        <a href="#" class="top-contact">Contact Us</a>-->
-                    </div>
+                    <div class="vl-header-top-content"></div>
                 </div>
                 <div class="col-lg-6">
                     <div class="vl-header-top-icon d-flex align-items-center">
@@ -77,9 +74,9 @@
                         </div>
                         <div class="main-menu <?= isset($divClass) ? $divClass : '' ?>">
                             <ul>
-                                <li><a href="/"><?php echo t('nav_home'); ?> <!--<i class="fa-solid fa-angle-down"></i>--></a></li>
-                                <li><a href="/hakkimizda"><?php echo t('nav_about'); ?></a></li>
-                                <li><a href="#"><?php echo t('nav_blog'); ?> <!--<i class="fa-solid fa-angle-down"></i>--></a>
+                                <li><a href="index.php"><?php echo t('nav_home'); ?> <!--<i class="fa-solid fa-angle-down"></i>--></a></li>
+                                <li><a href="about.php"><?php echo t('nav_about'); ?></a></li>
+                                <li><a href="blog.php"><?php echo t('nav_blog'); ?> <!--<i class="fa-solid fa-angle-down"></i>--></a>
                                    <!-- <ul class="dropdown-padding">
                                         <li><a href="blog.php"><?php /*echo t('nav_blog'); */?></a></li>
                                         <li><a href="blog-left.php"><?php /*echo t('nav_blog_left'); */?></a></li>

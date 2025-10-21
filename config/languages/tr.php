@@ -8,7 +8,10 @@ return [
     'nav_projects' => 'Ürünlerimiz',
     'nav_contact' => 'İletişim',
     'nav_e_catalog' => 'E-KATALOG',
-    // Navigation
+    'mobile_lets_start' => 'Hadi Başlayalım',
+    'mobile_contact_info' => 'İletişim Bilgileri',
+    'mobile_social_media' => 'Sosyal Medya',
+    'address_detail' => 'Yeni Sanayi Mh. 581 Sk. No:10 NAZİLLİ / AYDIN',    // Navigation
     'home' => 'Anasayfa',
     'about' => 'Hakkımızda',
     'services' => 'Hizmetler',
@@ -17,6 +20,9 @@ return [
     'blog' => 'Blog',
     'contact' => 'İletişim',
     'follow_us' => 'Takip Edin:',
+    'let_s_start' => 'Hadi Başlayalım',
+    'contact_info' => 'İletişim Bilgileri',
+    'social_media' => 'Sosyal Medya',
 
     // Hero Section
     'hero_title_1' => 'Her Yükte Güven, Her Yolda Sersed!',
@@ -25,16 +31,53 @@ return [
     'hero_subtitle_2' => 'Çiftçimizin başarısı için çalışıyor, birlikte büyüyoruz.',
     'learn_more' => 'Hakkımızda Bilgi Edinin',
 
-    // About Section
-    'about_title' => 'Toprakla uyumlu, çiftçimizle güçlü..',
-    'about_description' => 'Üretimin her aşamasında yanınızdayız. Tarladan yola, doğadan ilhamla şekillendirdiğimiz romörk çözümlerimizle işinize değer katıyoruz.',
-    'about_box_1_title' => 'Sersed\'le Yükünü Taşırsın, Geleceğe Yatırım Yaparsın!',
-    'about_box_1_text' => 'Sadece romörk üretmiyoruz; dayanıklı, güvenilir ve uzun ömürlü taşıma çözümleri sunarak tarımsal üretime kalıcı katkılar sağlıyoruz. Sersed ile bugün taşıdığınız her yük, geleceğe yapılan bir yatırımdır.',
-    'about_box_2_title' => 'Çiftçimizin Güvencesi: Yerli Üretim, Kaliteli Çözümler',
-    'about_box_2_text' => 'Yerli üretim gücümüz, kaliteli malzeme anlayışımız ve saha ihtiyaçlarına göre geliştirdiğimiz modellerimizle, her koşulda çiftçimizin yanındayız. Her romörk, bir güven sözüdür.',
-    'about_small_text' => 'Tarlada geçen emeği biliyor, yükü birlikte taşıyoruz. Dayanıklı ve işlevsel ürünlerimizle tarımın ritmine ayak uyduruyor, işinizi kolaylaştırmak için çalışıyoruz.',
-    'our_video' => 'Videomuz',
+    // About sayfası ana içerik
+    'about_page_subtitle' => 'HAKKIMIZDA',
+    'about_page_main_title' => 'Çiftçimizin Gücüne Güç Katıyoruz',
+    'about_page_main_description' => 'Türkiye\'nin güvenilir tarım ekipmanları üreticisi Sersed olarak, modern ve dayanıklı römorklar, havuz römorklar ve özel tarım ekipmanları ile çiftçilerimizin başarısına ortak oluyoruz.',
 
+    'about_page_secondary_description' => 'Denizli merkezli fabrikamızda ürettiğimiz yarım römorklar, havuz römorklar, UTV/ATV taşıma römorkları ve özel tarım ekipmanları ile Türkiye genelindeki çiftçilerimize hizmet veriyoruz. Sağlam konstrüksiyon ve kaliteli malzeme kullanımı ile uzun yıllar dayanıklı kullanım sağlıyoruz.',
+
+    'about_page_feature_1' => '15-20 tonluk kapasitede güçlü römork çözümleri',
+    'about_page_feature_2' => 'UTV ve ATV taşıma için özel tasarım römorklar',
+    'about_page_feature_3' => 'Türkiye geneli satış ve servis ağı',
+
+    // Misyon bölümü
+    'mission_title' => 'Misyonumuz: Tarımın Teknoloji Ortağı',
+    'mission_description_1' => 'Türk tarımının modernleşmesine katkıda bulunmak için, en kaliteli malzemelerle ürettiğimiz römorklar ve tarım ekipmanları ile çiftçilerimizin verimliliğini artırıyoruz.',
+    'mission_description_2' => 'Denizli\'den tüm Türkiye\'ye uzanan üretim ve hizmet ağımızla, çiftçilerimizin her zaman yanında olan güvenilir bir marka olmayı hedefliyoruz.',
+
+    'mission_point_1' => 'Monoblock ve yarım römork üretiminde öncü teknoloji',
+    'mission_point_2' => 'Havuz römork sistemleri ile etkili taşımacılık',
+    'mission_point_3' => 'UTV/ATV taşıma römorkları ile özel çözümler',
+    'mission_point_4' => 'Çevre dostu üretim ve sürdürülebilir kalite anlayışı',
+
+    // Vizyon bölümü
+    'vision_section_subtitle' => 'GELECEĞE BAKIŞ',
+    'vision_section_title' => 'Türkiye\'nin Römork Lideri',
+    'vision_section_description' => 'Tarım sektöründe römork ve özel ekipman üretiminde Türkiye\'nin lider markası olmak, yenilikçi tasarımlar ve üstün kalite ile çiftçilerimizin güvenilir ortağı olmak vizyonumuzuzdur.',
+
+    // Tab contents
+    'mission_tab' => 'Misyon',
+    'vision_tab' => 'Vizyon',
+    'history_tab' => 'Tarihçe',
+
+    'mission_tab_content' => 'Çiftçilerimizin ihtiyaçlarına uygun, dayanıklı ve güvenilir römorklar üretmek, modern tarım ekipmanları ile tarımsal verimliliği desteklemek ve Türk tarımının gelişimine katkıda bulunmak temel misyonumuzuzdur.',
+
+    'vision_tab_content' => 'Tarım römorkları ve özel ekipmanlar üretiminde Türkiye\'nin önde gelen markası olmak, sürekli yeniliğe açık üretim anlayışı ile çiftçilerimizin vazgeçilmez tercihi haline gelmek vizyonumuzuzdur.',
+
+    'history_tab_content' => 'Denizli\'de başladığımız üretim yolculuğumuzda, sürekli gelişen teknoloji ve artan müşteri memnuniyeti ile bugün Türkiye\'nin güvenilir römork üreticilerinden biri konumundayız.',
+
+    // İstatistikler bölümü
+    'stats_subtitle' => 'İSTATİSTİKLERİMİZ',
+    'stats_title' => 'Güçlü Üretim, Memnun Müşteriler',
+    'stats_description' => 'Modern üretim tesislerimizde gerçekleştirdiğimiz kaliteli üretim ve binlerce memnun çiftçimizle tarım sektöründeki güvenilirliğimizi kanıtlıyoruz.',
+
+    'stats_projects_completed' => 'Tamamlanan Römork',
+    'stats_monthly_capacity' => 'Üretim Tesisi Alanı',
+    'stats_natural_stones' => 'Kalite Garantisi',
+    'stats_partners_customers' => 'Memnun Çiftçi',
+    'contact_us_button' => 'İletişime Geçin',
     // Testimonials
     'testimonials' => 'YORUMLAR',
     'testimonials_title' => 'Memnuniyet Hikayeleri',
@@ -68,35 +111,90 @@ return [
         ['image' => 'assets/img/gallery/vl-gallery-1.6.png'],
     ],
 
-    // Blog
-    'blogs' => 'Bloglar',
-    'blog_title' => 'Yükünüzü Hafifletin, Çiftçiliğinizi Güçlendirin',
-    'blog_description' => 'Sersed Römork ile ağır yükler artık sorun değil. Yenilikçi çözümlerimizle taşımacılıkta verimliliği, güvenliği ve estetiği bir araya getiriyoruz. İpuçları, kullanım önerileri ve sektör haberleri için blogumuzu keşfedin.',
-    'read_more' => 'Daha Fazla',
-
-    'blog_1' => [
-        'title' => 'Römorkta Gücün ve Güvenin Adı: Sersed',
-        'summary' => 'Dayanıklılığı, uzun ömürlü yapısı ve mühendislik tasarımıyla Sersed Römorkları her sektörde tercih ediliyor. Gerçek uygulama örnekleriyle ilham alın.',
-        'image' => 'vl-blg-1.1.webp',
-        'date' => '16 Haziran 2025',
-        'author' => 'Kerim Öztürk',
-        'link' => 'blog-single.php',
-    ],
-    'blog_2' => [
-        'title' => 'Taşımacılığın Sessiz Kahramanı: Römorklar',
-        'summary' => 'Her Sersed römork, mühendislik ve üretim kalitesinin birleşimidir. Sadece bir taşıma aracı değil; işinizin vazgeçilmez destekçisidir.',
-        'image' => 'vl-blg-1.2.webp',
-        'date' => '20 Haziran 2025',
-        'author' => 'Kerim Öztürk',
-        'link' => 'blog-single.php',
-    ],
-    'blog_3' => [
-        'title' => 'Endüstriyel Projelerde Sersed İmzası',
-        'summary' => 'Tarım, inşaat ve lojistik sektöründe Sersed Römorkları’nın özel projelere sağladığı katkıları inceleyin.',
-        'image' => 'vl-blg-1.3.webp',
-        'date' => '1 Temmuz 2025',
-        'author' => 'Kerim Öztürk',
-        'link' => '#',
+    //Blog
+    'blogs' => 'Blog',
+    'blog_items' => [
+        [
+            'id' => 1,
+            'title' => 'Tarla Günlükleri: Çiftçilerimizin Başarı Hikayeleri',
+            'summary' => 'Sersed’in modern römorkları ve tarım ekipmanları ile verimliliğini artıran çiftçilerimizin gerçek hayat hikayelerine göz atın.',
+            'date' => '16 Ekim 2025',
+            'author' => 'Ahmet Yılmaz',
+            'image' => 'product-1-1.webp',
+            'content' => '<p>Bu yazıda Sersed ekipmanlarını kullanarak hasatta rekor kıran ve maliyetlerini düşüren çiftçilerimizin hikayelerini bulacaksınız...</p>'
+        ],
+        [
+            'id' => 2,
+            'title' => 'Tarımda Verimliliği Artırma İpuçları',
+            'summary' => 'Modern römork ve ekipman kullanımıyla tarım süreçlerinizi nasıl daha verimli hale getirebileceğinizi öğrenin.',
+            'date' => '16 Ekim 2025',
+            'author' => 'Mehmet Demir',
+            'image' => 'product-19-2.webp',
+            'content' => '<p>Sersed’in sağlam ve uzun ömürlü ekipmanları ile tarlada işlerinizi hızlandıracak öneriler...</p>'
+        ],
+        [
+            'id' => 3,
+            'title' => 'Başarı İçin İş Birliği: Çiftçi ve Sersed El Ele',
+            'summary' => 'Ekip çalışması ve güçlü ekipmanlarla nasıl büyük başarılar elde edildiğini keşfedin.',
+            'date' => '16 Ekim 2025',
+            'author' => 'Zeynep Kaya',
+            'image' => 'product-18-1.webp',
+            'content' => '<p>Çiftçilerimizle kurduğumuz iş birliklerinin verimliliğe olan etkileri...</p>'
+        ],
+        [
+            'id' => 4,
+            'title' => 'Değişimin Hikayeleri: İlham Veren Tarım Projeleri',
+            'summary' => 'Türkiye’nin dört bir yanında hayata geçen tarım projeleri ve bunların çiftçilerimize etkileri.',
+            'date' => '16 Ekim 2025',
+            'author' => 'Ali Can',
+            'image' => 'product-7-1.webp',
+            'content' => '<p>Sersed’in desteklediği projeler sayesinde tarımda dönüşüm hikayeleri...</p>'
+        ],
+        [
+            'id' => 5,
+            'title' => 'Fark Yaratmak: Tarımda Yenilikçi Çözümler',
+            'summary' => 'Yeni nesil tarım ekipmanlarımızın sunduğu çözümler ve çiftçilerimizin elde ettiği sonuçlar.',
+            'date' => '16 Ekim 2025',
+            'author' => 'Ayşe Arslan',
+            'image' => 'product-11-2.webp',
+            'content' => '<p>Dayanıklı ve fonksiyonel römorklarımızın tarımdaki yenilikçi kullanım örnekleri...</p>'
+        ],
+        [
+            'id' => 6,
+            'title' => 'Çiftçilerimizi Güçlendirmek: İlham ve Destek',
+            'summary' => 'Sersed’in çiftçilere sunduğu destek programları ve ilham veren başarı öyküleri.',
+            'date' => '16 Ekim 2025',
+            'author' => 'Murat Güneş',
+            'image' => 'product-26-2.webp',
+            'content' => '<p>Desteklerimizle güçlenen çiftçilerimizin başarı hikayeleri...</p>'
+        ],
+        [
+            'id' => 7,
+            'title' => 'İlham Veren Değişim: Umut ve Başarı',
+            'summary' => 'Çiftçilerimizin azimle çalışarak yarattığı olumlu değişimler.',
+            'date' => '16 Ekim 2025',
+            'author' => 'Fatma Koç',
+            'image' => 'product-27.webp',
+            'content' => '<p>Tarımda umut veren dönüşüm hikayeleri...</p>'
+        ],
+        [
+            'id' => 8,
+            'title' => 'Geleceği İnşa Etmek: Dayanışma ve Destek',
+            'summary' => 'Birlikte çalışarak tarımda daha parlak bir gelecek inşa etmenin yolları.',
+            'date' => '16 Ekim 2025',
+            'author' => 'Mustafa Şahin',
+            'image' => 'product-19-1.webp',
+            'content' => '<p>Dayanışma kültürünün tarıma etkisi...</p>'
+        ],
+        [
+            'id' => 9,
+            'title' => 'Değişimi Güçlendirmek: Hikayeler ve Güncellemeler',
+            'summary' => 'Sersed’in yürüttüğü projelerden güncel haberler ve çiftçilerimizin başarı hikayeleri.',
+            'date' => '16 Ekim 2025',
+            'author' => 'Elif Yıldız',
+            'image' => 'product-4.webp',
+            'content' => '<p>Güncel projelerimizden sahadan notlar...</p>'
+        ],
     ],
 
     // CTA Section
@@ -148,7 +246,6 @@ return [
     'products_page_title' => 'Ürünlerimiz - Sersed',
     'products_title' => 'Ürünlerimiz',
     'our_products' => 'Ürünlerimiz',
-    'view_details' => 'Detaylar',
 
 // Product Detail Page
     'product_detail_page_title' => 'Ürün Detayları - Sersed',
@@ -157,6 +254,10 @@ return [
     'product_description' => 'Ürün Açıklaması',
     'product_detail' => '',
     'color_options' => 'Renk Seçenekleri',
+    'blue' => 'Mavi',
+    'red' => 'Kırmızı',
+    'green' => 'Yeşil',
+    'black' => 'Siyah',
 
 // Product List
     'products_list' => [
