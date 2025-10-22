@@ -6,7 +6,7 @@
             <div class="col-lg-4 col-md-6">
                 <div class="vl-footer-widget-1 mb-30">
                     <div class="vl-footer-logo">
-                        <a href="index.php"><img src="assets/img/logo/sersed_logo.png" alt=""></a>
+                        <a href="index.php"><img src="assets/img/logo/sersed_logo.webp" alt=""></a>
                     </div>
                     <div class="vl-footer-content">
                         <p><?= nl2br(t('footer_description')) ?></p>
